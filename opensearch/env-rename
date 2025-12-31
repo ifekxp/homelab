@@ -1,0 +1,3 @@
+# Rename env-rename file to .env
+export OPENSEARCH_ADMIN_PASSWORD="<VERIFIED STRONG ADMIN PASSWORD!!>"
+export OPENSEARCH_IMAGE_VERSION=3.4.0
